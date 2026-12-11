@@ -38,10 +38,20 @@ export function ProjectLogos({ onSelect }: { onSelect: (id: string) => void }) {
                       toneTint[projectTone(project.id)],
                     )}
                   >
-                    <ProjectSymbol
-                      variant={project.art}
-                      className="size-14 transition-transform duration-700 ease-out group-hover:scale-110 group-hover:-rotate-12 sm:size-16"
-                    />
+                    {project.logo ? (
+                      <img
+                        src={project.logo}
+                        alt=""
+                        loading="lazy"
+                        draggable={false}
+                        className="size-full object-contain p-4 transition-transform duration-700 ease-out group-hover:scale-110 group-hover:-rotate-6 sm:p-5"
+                      />
+                    ) : (
+                      <ProjectSymbol
+                        variant={project.art}
+                        className="size-14 transition-transform duration-700 ease-out group-hover:scale-110 group-hover:-rotate-12 sm:size-16"
+                      />
+                    )}
                   </span>
                   <span className="label-mono text-muted-foreground transition-all duration-500 group-hover:text-foreground md:translate-y-1 md:opacity-0 md:group-hover:translate-y-0 md:group-hover:opacity-100 md:group-focus-visible:translate-y-0 md:group-focus-visible:opacity-100">
                     {project.name}

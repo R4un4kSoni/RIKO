@@ -1,7 +1,9 @@
 // All showcase projects live here. Add an entry to show a new project: the carousel,
 // the logo collection and the hero categories all read from this list.
-//
-// The four entries below are SAMPLES (sample: true). Replace them with real work.
+
+import pixelwaveLogo from "../../assets/riko_pro/pixelwave.svg";
+import rikoLogo from "../../assets/owner_pro/favicon.svg";
+import musicversLogo from "../../assets/owner_pro/musicvers.ico.svg";
 
 export type CollectionId = "riko" | "founder";
 export type ProjectCategory = "Identity" | "Motion" | "Art";
@@ -19,6 +21,8 @@ export interface Project {
   art: ArtVariant;
   /** Optional screenshot or artwork URL. */
   image?: string;
+  /** Optional project mark shown in the Selected Experiments collection. */
+  logo?: string;
   /** Link for the "View project" action. */
   url?: string;
   /** GitHub repository link. */
@@ -41,48 +45,48 @@ export const collections: Record<CollectionId, { title: string; short: string; n
 
 export const projects: Project[] = [
   {
-    id: "riko-sample-01",
+    id: "pixelwave",
     collection: "riko",
-    name: "Studio Sample 01",
-    description: "Sample entry. Replace with a short description of a RIKO studio project.",
-    category: "Identity",
-    stack: ["Add stack"],
-    status: "Sample",
-    art: "orbit",
-    sample: true,
-  },
-  {
-    id: "riko-sample-02",
-    collection: "riko",
-    name: "Studio Sample 02",
-    description: "Sample entry. Replace with a short description of a RIKO studio project.",
+    name: "PIXELWAVE",
+    description:
+      "A pixel-art world shaped by the music already playing. PIXELWAVE detects your current track and turns local system audio into a living 16-bit landscape with a reactive visualizer.",
     category: "Motion",
-    stack: ["Add stack"],
-    status: "Sample",
+    stack: ["JavaScript", "Python", "NumPy"],
+    status: "In development",
     art: "waves",
-    sample: true,
+    logo: pixelwaveLogo,
+    repo: "https://github.com/R4un4kSoni/PIXELWAVE",
+    sample: false,
   },
   {
-    id: "founder-sample-01",
+    id: "riko-site",
     collection: "founder",
-    name: "Founder Sample 01",
-    description: "Sample entry. Replace with a short description of an independent project.",
-    category: "Art",
-    stack: ["Add stack"],
-    status: "Sample",
-    art: "grid",
-    sample: true,
+    name: "RIKO",
+    description:
+      "An independent creative studio exploring software, web experiences, creative technology, and experimental design.",
+    category: "Identity",
+    stack: ["React", "TypeScript", "TanStack Start"],
+    status: "Live",
+    art: "orbit",
+    logo: rikoLogo,
+    url: "https://github.com/R4un4kSoni/RIKO",
+    repo: "https://github.com/R4un4kSoni/RIKO",
+    sample: false,
   },
   {
-    id: "founder-sample-02",
+    id: "musicvers",
     collection: "founder",
-    name: "Founder Sample 02",
-    description: "Sample entry. Replace with a short description of an independent project.",
+    name: "MusicVers",
+    description:
+      "A local-first desktop and browser music player built with Python, pywebview, VLC, and the musicVer web app. It includes music discovery, a personal library, playlists, synced lyrics, and desktop playback.",
     category: "Motion",
-    stack: ["Add stack"],
-    status: "Sample",
+    stack: ["Python", "JavaScript", "pywebview", "VLC"],
+    status: "In development",
     art: "stack",
-    sample: true,
+    logo: musicversLogo,
+    url: "https://r4un4ksoni.github.io/MusicVers/",
+    repo: "https://github.com/R4un4kSoni/MusicVers",
+    sample: false,
   },
 ];
 

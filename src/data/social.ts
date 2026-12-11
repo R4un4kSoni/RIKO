@@ -2,7 +2,7 @@
 // shows as "not linked yet" instead of pointing somewhere invented.
 import { studio } from "./config";
 
-export type SocialId = "instagram" | "discord" | "x" | "github";
+export type SocialId = "instagram" | "discord" | "github";
 
 export interface SocialLink {
   id: SocialId;
@@ -11,8 +11,7 @@ export interface SocialLink {
 }
 
 export const socialLinks: SocialLink[] = [
-  { id: "instagram", label: "Instagram", url: "" }, // EDIT: add Instagram profile URL
-  { id: "discord", label: "Discord", url: "" }, // EDIT: add Discord invite or profile URL
-  { id: "x", label: "X", url: "" }, // EDIT: add X profile URL
+  { id: "instagram", label: "Instagram", url: "https://www.instagram.com/raunak1_10/" },
+  { id: "discord", label: "Discord", url: "https://discord.com/users/1251564214062026914" },
   { id: "github", label: "GitHub", url: studio.githubUrl },
 ];
