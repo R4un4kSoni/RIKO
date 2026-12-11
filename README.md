@@ -1,30 +1,45 @@
-# Welcome to your Lovable project
+# RIKO
 
-This project was built with [Lovable](https://lovable.dev).
+RIKO is an independent creative studio exploring software, web experiences, creative technology, and experimental design. This site is built with React and TanStack Start, with project and studio content kept in `src/data/`.
 
-## Build with Lovable
+## Run locally
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+Requirements: Node.js 22 or newer and [Bun](https://bun.sh/).
 
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
+git clone https://github.com/R4un4kSoni/RIKO.git
+cd RIKO
+bun install --frozen-lockfile
+bun run dev
 ```
 
-## Built with
+Open the local URL printed by Vite. The app uses `/RIKO/` as its base path to match the GitHub Pages project URL.
 
-- TanStack Start
-- TypeScript
-- React
+## Build
+
+```sh
+bun run build
+```
+
+The static site is generated in `.output/public/`.
+
+## Publish
+
+Build the static site with `bun run build`, then publish the contents of `.output/public/` to the `gh-pages` branch.
+
+In the repository's **Settings → Pages**, select **Deploy from a branch**, then choose `gh-pages` and `/(root)`. The site will be available at [https://r4un4ksoni.github.io/RIKO/](https://r4un4ksoni.github.io/RIKO/).
+
+## Project structure
+
+- Studio copy and settings: `src/data/config.ts`
+- Project entries: `src/data/projects.ts`
+- Social links: `src/data/social.ts`
+- Page sections: `src/components/riko/`
+- Home page composition: `src/routes/index.tsx`
+
+## Stack
+
+- React and TypeScript
+- TanStack Start and TanStack Router
 - Tailwind CSS
-# RIKO
+- Three.js hero artwork, loaded in the browser with a non-WebGL fallback
