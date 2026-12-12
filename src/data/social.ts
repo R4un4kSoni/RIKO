@@ -11,7 +11,7 @@ export interface SocialLink {
 }
 
 export const socialLinks: SocialLink[] = [
-  { id: "instagram", label: "Instagram", url: "https://www.instagram.com/raunak1_10/" },
+  { id: "instagram", label: "Instagram", url: "https://www.instagram.com/studio_rik0/" },
   { id: "discord", label: "Discord", url: "https://discord.com/users/1251564214062026914" },
   { id: "github", label: "GitHub", url: studio.githubUrl },
 ];
