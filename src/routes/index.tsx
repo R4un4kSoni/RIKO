@@ -53,7 +53,7 @@ function Index() {
       <main>
         <Hero onCategory={showCategory} />
         <ProjectShowcase request={request} />
-        <ProjectLogos onSelect={showProject} />
+        <ProjectLogos />
         <About />
         <Founder />
       </main>
